@@ -1,0 +1,2 @@
+#!/bin/bash
+./tests/column_store_test ./tests/vectorized_execution_test ./tests/compression_test

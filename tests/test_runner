@@ -1,0 +1,8 @@
+#!/bin/bash
+# Test runner script for column-store-engine
+
+# Compile all test files
+make -j \
+	&& ./tests/column_store_test \
+	&& ./tests/vectorized_execution_test \
+	&& ./tests/compression_test
